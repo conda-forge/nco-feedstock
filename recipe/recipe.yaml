@@ -1,5 +1,5 @@
 context:
-  version: "5.4.2"
+  version: "5.4.3"
 
 package:
   name: nco
@@ -7,13 +7,10 @@ package:
 
 source:
   url: https://github.com/nco/nco/archive/${{ version }}.tar.gz
-  sha256: 082a483ec08a8afe91a645cc2fcabae01c2070ae0cec9218c4ad43760dae4e5c
-  patches:
-    # ncremap aborts if ps is missing or exits non-zero; read /proc instead
-    - 0001-ncremap-find-parent-without-ps.patch
+  sha256: 0b10cd8aca283765b657442020304fd356002b1170139895ceb672b58a976448
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
